@@ -1,0 +1,25 @@
+{
+  "name": "qbooks_generic_playbooks",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev:test": "nodemon mustache-example/test.js",
+    "dev:invoice1": "nodemon Email-Templates/invoice1.js",
+    "dev:invoice2": "nodemon Email-Templates/invoice2.js",
+    "dev:invoice3": "nodemon Email-Templates/invoice3.js",
+    "dev:invoice4": "nodemon Email-Templates/invoice4.js",
+    "dev:callSummary": "nodemon Email-Templates/callSummary.js",
+    "dev:checkPaused": "nodemon Email-Templates/checkPaused.js",
+    "dev:missedCall": "nodemon Email-Templates/missedCall.js",
+    "dev:missedCallInternal": "nodemon Email-Templates/missedCallInternal.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "mustache": "^4.2.0",
+    "nodemon": "^3.1.10"
+  }
+}
